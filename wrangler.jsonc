@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "orange-money-max-it-cote-d-ivoir",
+  "name": "orange-max-it-ci-link",
   "main": "worker.js",
   "compatibility_date": "2024-09-23",
 
